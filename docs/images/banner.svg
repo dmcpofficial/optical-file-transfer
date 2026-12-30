@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="55%" stop-color="#0E0E17"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 160) rotate(12) scale(460 220)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 90) rotate(-15) scale(340 180)">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#27272A" stroke-opacity="0.35" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#glow)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1278" height="318" rx="17" stroke="#27272A" stroke-width="1.5"/>
+
+  <!-- 8-Color Optical Matrix Emblem -->
+  <g transform="translate(64, 74)">
+    <rect x="0" y="0" width="72" height="72" rx="16" fill="#06060B" stroke="#6366F1" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="14" y="14" width="13" height="13" rx="3" fill="#EF4444"/>
+    <rect x="30" y="14" width="13" height="13" rx="3" fill="#10B981"/>
+    <rect x="46" y="14" width="13" height="13" rx="3" fill="#3B82F6"/>
+    <rect x="14" y="30" width="13" height="13" rx="3" fill="#FACC15"/>
+    <rect x="30" y="30" width="13" height="13" rx="3" fill="#EC4899"/>
+    <rect x="46" y="30" width="13" height="13" rx="3" fill="#06B6D4"/>
+    <rect x="14" y="46" width="13" height="13" rx="3" fill="#FAFAFA"/>
+    <rect x="30" y="46" width="29" height="13" rx="3" fill="#6366F1"/>
+  </g>
+
+  <text x="152" y="106" fill="#FAFAFA" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1">Optical File Transfer</text>
+  <text x="154" y="138" fill="#A1A1AA" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="500">High-Throughput 8-Color 2D Matrix Screen-to-Camera Transfer (WIP)</text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(64, 184)">
+    <rect x="0" y="0" width="174" height="36" rx="8" fill="#111113" stroke="#27272A"/>
+    <circle cx="18" cy="18" r="4" fill="#06B6D4"/>
+    <text x="32" y="23" fill="#E4E4E7" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="600">3-Bit / Cell</text>
+
+    <rect x="186" y="0" width="186" height="36" rx="8" fill="#111113" stroke="#27272A"/>
+    <circle cx="204" cy="18" r="4" fill="#6366F1"/>
+    <text x="218" y="23" fill="#E4E4E7" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="600">Reed-Solomon FEC</text>
+
+    <rect x="384" y="0" width="194" height="36" rx="8" fill="#111113" stroke="#27272A"/>
+    <circle cx="402" cy="18" r="4" fill="#10B981"/>
+    <text x="416" y="23" fill="#E4E4E7" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="600">Vectorized NumPy</text>
+
+    <rect x="590" y="0" width="166" height="36" rx="8" fill="#111113" stroke="#27272A"/>
+    <circle cx="608" cy="18" r="4" fill="#F59E0B"/>
+    <text x="622" y="23" fill="#E4E4E7" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="600">~4.7ms Render</text>
+  </g>
+
+  <text x="64" y="256" fill="#71717A" font-family="JetBrains Mono, Consolas, monospace" font-size="12">OPENCV  •  NUMPY BATCH HSV  •  PYGAME SENDER  •  GF(256) REED-SOLOMON  •  AIR-GAP OPTICAL</text>
+  <text x="64" y="280" fill="#A1A1AA" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Created by Pasindu Dissanayaka (@dmcpofficial)</text>
+
+  <!-- Right Mini Optical Matrix Preview -->
+  <g transform="translate(925, 60)">
+    <rect x="0" y="0" width="290" height="200" rx="14" fill="#111113" stroke="#27272A" stroke-width="1.5"/>
+    <text x="16" y="28" fill="#FAFAFA" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">100×60 Color Matrix Frame</text>
+    <rect x="218" y="13" width="56" height="20" rx="10" fill="#451A03"/>
+    <text x="246" y="27" text-anchor="middle" fill="#FBBF24" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="700">WIP</text>
+
+    <!-- 8-color calibration strip -->
+    <g transform="translate(16, 42)">
+      <rect x="0" y="0" width="32" height="10" fill="#18181B" stroke="#3F3F46"/>
+      <rect x="32" y="0" width="32" height="10" fill="#EF4444"/>
+      <rect x="64" y="0" width="32" height="10" fill="#22C55E"/>
+      <rect x="96" y="0" width="32" height="10" fill="#3B82F6"/>
+      <rect x="128" y="0" width="32" height="10" fill="#EAB308"/>
+      <rect x="160" y="0" width="32" height="10" fill="#D946EF"/>
+      <rect x="192" y="0" width="32" height="10" fill="#06B6D4"/>
+      <rect x="224" y="0" width="34" height="10" fill="#FAFAFA"/>
+    </g>
+
+    <!-- Stylized matrix cells -->
+    <g transform="translate(16, 58)">
+      <rect x="0" y="0" width="258" height="72" rx="6" fill="#09090B" stroke="#27272A"/>
+      <rect x="8" y="8" width="18" height="12" rx="2" fill="#06B6D4"/>
+      <rect x="30" y="8" width="18" height="12" rx="2" fill="#EF4444"/>
+      <rect x="52" y="8" width="18" height="12" rx="2" fill="#EAB308"/>
+      <rect x="74" y="8" width="18" height="12" rx="2" fill="#22C55E"/>
+      <rect x="96" y="8" width="18" height="12" rx="2" fill="#D946EF"/>
+      <rect x="118" y="8" width="18" height="12" rx="2" fill="#3B82F6"/>
+      <rect x="140" y="8" width="18" height="12" rx="2" fill="#FAFAFA"/>
+      <rect x="162" y="8" width="18" height="12" rx="2" fill="#22C55E"/>
+      <rect x="184" y="8" width="18" height="12" rx="2" fill="#06B6D4"/>
+      <rect x="206" y="8" width="18" height="12" rx="2" fill="#EF4444"/>
+      <rect x="228" y="8" width="22" height="12" rx="2" fill="#EAB308"/>
+
+      <rect x="8" y="26" width="18" height="12" rx="2" fill="#3B82F6"/>
+      <rect x="30" y="26" width="18" height="12" rx="2" fill="#FAFAFA"/>
+      <rect x="52" y="26" width="18" height="12" rx="2" fill="#D946EF"/>
+      <rect x="74" y="26" width="18" height="12" rx="2" fill="#06B6D4"/>
+      <rect x="96" y="26" width="18" height="12" rx="2" fill="#EF4444"/>
+      <rect x="118" y="26" width="18" height="12" rx="2" fill="#EAB308"/>
+      <rect x="140" y="26" width="18" height="12" rx="2" fill="#22C55E"/>
+      <rect x="162" y="26" width="18" height="12" rx="2" fill="#3B82F6"/>
+      <rect x="184" y="26" width="18" height="12" rx="2" fill="#FAFAFA"/>
+      <rect x="206" y="26" width="18" height="12" rx="2" fill="#D946EF"/>
+      <rect x="228" y="26" width="22" height="12" rx="2" fill="#06B6D4"/>
+
+      <rect x="8" y="44" width="18" height="12" rx="2" fill="#22C55E"/>
+      <rect x="30" y="44" width="18" height="12" rx="2" fill="#EAB308"/>
+      <rect x="52" y="44" width="18" height="12" rx="2" fill="#3B82F6"/>
+      <rect x="74" y="44" width="18" height="12" rx="2" fill="#FAFAFA"/>
+      <rect x="96" y="44" width="18" height="12" rx="2" fill="#06B6D4"/>
+      <rect x="118" y="44" width="18" height="12" rx="2" fill="#EF4444"/>
+      <rect x="140" y="44" width="18" height="12" rx="2" fill="#D946EF"/>
+      <rect x="162" y="44" width="18" height="12" rx="2" fill="#EAB308"/>
+      <rect x="184" y="44" width="18" height="12" rx="2" fill="#22C55E"/>
+      <rect x="206" y="44" width="18" height="12" rx="2" fill="#3B82F6"/>
+      <rect x="228" y="44" width="22" height="12" rx="2" fill="#FAFAFA"/>
+    </g>
+
+    <text x="16" y="152" fill="#A1A1AA" font-family="JetBrains Mono, Consolas, monospace" font-size="10">Render: <tspan fill="#10B981">4.7 ms</tspan>  •  Decode: <tspan fill="#38BDF8">29.3 ms</tspan></text>
+    <text x="16" y="176" fill="#71717A" font-family="JetBrains Mono, Consolas, monospace" font-size="10">RS(255,200) • 9/9 pytest passing</text>
+  </g>
+</svg>
